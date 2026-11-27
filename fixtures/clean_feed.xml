@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Research Watch (mock)</title>
+<item><title>Paper: Deterministic Agents for Literature Review</title>
+<link>https://example.org/papers/deterministic-agents</link>
+<guid>paper-001</guid><pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
+<description>A study of deterministic pipelines for literature monitoring. Submission deadline: 2026-12-15.</description></item>
+<item><title>Workshop on Agent Reliability</title>
+<link>https://example.org/workshops/reliability</link>
+<guid>workshop-002</guid><pubDate>Fri, 27 Nov 2026 11:00:00 GMT</pubDate>
+<description>Call for papers open. Deadline: 2026-12-01 for abstracts.</description></item>
+</channel></rss>

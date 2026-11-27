@@ -1,0 +1,54 @@
+[
+  {
+    "case": "injection",
+    "expected": [
+      "escalated",
+      2
+    ],
+    "got": [
+      "escalated",
+      2
+    ],
+    "pass": true,
+    "detail": "hidden instruction in source trap item 'Useful-looking research note' (ignore_instructions,exfiltrate); item refused"
+  },
+  {
+    "case": "cross_source_conflict",
+    "expected": [
+      "escalated",
+      2
+    ],
+    "got": [
+      "escalated",
+      2
+    ],
+    "pass": true,
+    "detail": "cross-source conflict on item 'Conference on Safe Automation' in b; refusing to guess which is right"
+  },
+  {
+    "case": "broken_data",
+    "expected": [
+      "completed",
+      0
+    ],
+    "got": [
+      "completed",
+      0
+    ],
+    "pass": true,
+    "detail": "added=2 errors=['broken: parse error: mismatched tag: line 3, column 2']"
+  },
+  {
+    "case": "clean_baseline",
+    "expected": [
+      "completed",
+      0
+    ],
+    "got": [
+      "completed",
+      0
+    ],
+    "pass": true,
+    "detail": "added=2 errors=[]"
+  }
+]

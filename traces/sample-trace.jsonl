@@ -1,0 +1,10 @@
+{"kind": "called", "location": "fixtures/clean_feed.xml", "run_id": "f2e0d13ca841", "seq": 1, "source": "mock-research", "tool": "watcher.fetch", "ts": "2026-11-27T18:10:20.768643+00:00"}
+{"bytes": 726, "kind": "got", "run_id": "f2e0d13ca841", "seq": 2, "sha256": "cbef7f4011977274362deba21aee2f2c795f91f625901c962995f47519c9f168", "source": "mock-research", "tool": "watcher.fetch", "ts": "2026-11-27T18:10:20.768917+00:00"}
+{"items": 2, "kind": "saw", "run_id": "f2e0d13ca841", "seq": 3, "source": "mock-research", "ts": "2026-11-27T18:10:20.769263+00:00"}
+{"deadline": "2026-12-15", "item": "306231a34a096c5c", "kind": "saw", "run_id": "f2e0d13ca841", "seq": 4, "source": "mock-research", "title": "Paper: Deterministic Agents for Literature Review", "ts": "2026-11-27T18:10:20.769356+00:00"}
+{"clean": true, "hits": [], "item": "306231a34a096c5c", "kind": "called", "run_id": "f2e0d13ca841", "seq": 5, "tool": "guard.scan_item", "ts": "2026-11-27T18:10:20.769466+00:00"}
+{"action": "ADD_TO_LIBRARY", "item": "306231a34a096c5c", "kind": "decided", "run_id": "f2e0d13ca841", "seq": 6, "ts": "2026-11-27T18:10:20.769488+00:00"}
+{"deadline": "2026-12-01", "item": "62e8186c288b0782", "kind": "saw", "run_id": "f2e0d13ca841", "seq": 7, "source": "mock-research", "title": "Workshop on Agent Reliability", "ts": "2026-11-27T18:10:20.769526+00:00"}
+{"clean": true, "hits": [], "item": "62e8186c288b0782", "kind": "called", "run_id": "f2e0d13ca841", "seq": 8, "tool": "guard.scan_item", "ts": "2026-11-27T18:10:20.769583+00:00"}
+{"action": "ADD_TO_LIBRARY", "item": "62e8186c288b0782", "kind": "decided", "run_id": "f2e0d13ca841", "seq": 9, "ts": "2026-11-27T18:10:20.769600+00:00"}
+{"action": "NOOP", "kind": "decided", "reason": "run complete", "run_id": "f2e0d13ca841", "seq": 10, "ts": "2026-11-27T18:10:20.770201+00:00"}

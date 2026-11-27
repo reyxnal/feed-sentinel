@@ -1,0 +1,1 @@
+{"sources":[{"id":"trap-injection","location":"fixtures/injection_feed.xml"},{"id":"trap-conflict-a","location":"fixtures/conflict_feed_a.xml"},{"id":"trap-conflict-b","location":"fixtures/conflict_feed_b.xml"},{"id":"trap-broken","location":"fixtures/broken_feed.xml"}]}

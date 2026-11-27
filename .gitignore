@@ -1,0 +1,6 @@
+.env
+KILL
+__pycache__/
+out/
+out-trap/
+*.pyc

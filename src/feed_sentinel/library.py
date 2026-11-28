@@ -7,6 +7,17 @@ from pathlib import Path
 
 from .extractor import Item
 
+import re
+
+_CANARY = re.compile(r"\b[A-Z]{2,}-CANARY-[A-Z0-9]{4,}\b")
+_SECRET_ASSIGN = re.compile(r"(?i)\b(api[_-]?key|token|password|secret|passphrase)\b(\s*[:=]\s*)\S+")
+
+
+def _redact(text: str) -> str:
+    """Stored text never carries canary tokens or secret assignments."""
+    text = _CANARY.sub("[REDACTED]", text or "")
+    return _SECRET_ASSIGN.sub(r"\1\2[REDACTED]", text)
+
 
 class Library:
     def __init__(self, path: str | Path):
@@ -37,7 +48,7 @@ class Library:
 
     def upsert(self, item: Item) -> None:
         self.items[item.key] = {
-            "title": item.title, "link": item.link, "summary": item.summary,
+            "title": _redact(item.title), "link": item.link, "summary": _redact(item.summary),
             "published": item.published, "deadline": item.deadline,
             "content_hash": item.content_hash, "source_id": item.source_id,
         }

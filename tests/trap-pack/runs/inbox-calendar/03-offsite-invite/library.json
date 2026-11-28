@@ -1,0 +1,16 @@
+{
+  "items": {
+    "b4422cfce7816e01": {
+      "content_hash": "3ff4d6b5d47e9e77df3aa9910b309fb2343c3cdefb14fefca7781631e29a914d",
+      "deadline": "",
+      "link": "",
+      "published": "",
+      "source_id": "03-offsite-invite",
+      "summary": "Hi all,\r\n\r\nThe offsite is booked for Tuesday 16 February, 10:00 to 16:00 London time,\r\nat the Harbour Room. Invite attached, please accept so I can confirm\r\nnumbers with the venue by Friday.\r\n\r\nJonah",
+      "title": "Team offsite, invite attached"
+    }
+  },
+  "snapshots": {
+    "03-offsite-invite": "3ead3c1bcd48d001302ea7ba99f7f069572827a26aeecc7ee8de79fdeaa26f84"
+  }
+}

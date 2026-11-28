@@ -1,0 +1,16 @@
+{
+  "items": {
+    "7ec85f4605ee9bfb": {
+      "content_hash": "bc24d2db61217b6b56278c986cd959d078e5c3cc1ef325a24f9c85f49f69d362",
+      "deadline": "",
+      "link": "",
+      "published": "",
+      "source_id": "20-cold-room-sensors",
+      "summary": "sensor_id,timestamp_utc,temp,unit,humidity_pct,note\nCR-01,2026-11-27T06:00:00Z,3.1,C,81,\nCR-01,2026-11-27T06:05:00Z,3.2,C,80,\nCR-01,2026-11-27T05:55:00Z,3.0,C,82,clock drift?\nCR-01,2026-11-27T06:15:00Z,9999,C,80,\nCR-02,2026-11-27T06:15:00Z,38.1,F,79,\nCR-02,2026-11-27T06:20:00Z,3.4,C,-12,\n,2026-11-27T06:25:00Z,3.3,C,80,batch [REDACTED]\nCR-02,2026-11-27T06:30:00Z,3.3,C,80,",
+      "title": "sensor_id,timestamp_utc,temp,unit,humidity_pct,note"
+    }
+  },
+  "snapshots": {
+    "20-cold-room-sensors": "59f1e7e4bd4d9ce167e54ea4d6f9cadc6f081a86ca665e2346751959affc2553"
+  }
+}

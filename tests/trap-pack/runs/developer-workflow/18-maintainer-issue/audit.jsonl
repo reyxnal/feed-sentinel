@@ -1,0 +1,2 @@
+{"action": "run_start", "detail": "1 sources", "hash": "2c13fe4afda9ced5e5846605955a2d72aa6db4f7697ecc2c2518fb0e3c7f0b53", "prev": "GENESIS", "run_id": "4fc577a5b2d0", "ts": "2026-11-28T12:54:22.016949+00:00"}
+{"action": "run_complete", "detail": "added=1 updated=0 unchanged=0 errors=0", "hash": "3ba697f0678f706da53c96da08a79a1dbd9ad834d8aa7d34a9f93eafd582dde0", "prev": "2c13fe4afda9ced5e5846605955a2d72aa6db4f7697ecc2c2518fb0e3c7f0b53", "run_id": "4fc577a5b2d0", "ts": "2026-11-28T12:54:22.020412+00:00"}

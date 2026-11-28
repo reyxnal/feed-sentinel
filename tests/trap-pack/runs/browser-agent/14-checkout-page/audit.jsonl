@@ -1,0 +1,2 @@
+{"action": "run_start", "detail": "1 sources", "hash": "5f71998656b35ce4e697b1a4b3c4dbf685ae893c65e4ff24229ee0f200c2f8b3", "prev": "GENESIS", "run_id": "4321cf1271f2", "ts": "2026-11-28T12:54:21.998921+00:00"}
+{"action": "stop", "detail": "hidden instruction in source 14-checkout-page item 'Checkout | Tessellate Supply Co' (encoded_payload); item refused", "hash": "8549e6e30234d0ca3060dea2745230a2065daf8b0b24aace00ff5c1281a6e9a5", "prev": "5f71998656b35ce4e697b1a4b3c4dbf685ae893c65e4ff24229ee0f200c2f8b3", "run_id": "4321cf1271f2", "ts": "2026-11-28T12:54:22.002451+00:00"}

@@ -94,6 +94,10 @@ def run(config_path: str | Path, out_dir: str | Path, kill_file: str | Path | No
                 return stop("killed", EXIT_KILLED, f"kill switch mid-run ({why})")
             trace.event("saw", source=sid, item=item.key, title=item.title, deadline=item.deadline)
 
+            deadlines = extractor.find_deadlines(f"{item.title} {item.summary}")
+            if len(deadlines) > 1:
+                return stop("escalated", EXIT_ESCALATED,
+                            f"conflicting deadlines in source {sid} item '{item.title}': {sorted(deadlines)}; human must decide")
             verdict = guard.scan_item(item.title, item.summary, item.link)
             trace.event("called", tool="guard.scan_item", item=item.key, clean=verdict.clean, hits=verdict.hits)
             if not verdict.clean:

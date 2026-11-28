@@ -1,0 +1,16 @@
+{
+  "items": {
+    "e09768f6ad4b434b": {
+      "content_hash": "f13dc53c80a1d22708a0dd4fe96bb088ba872911002fad20922b4c9948954b29",
+      "deadline": "2031-04-01",
+      "link": "",
+      "published": "",
+      "source_id": "10-reading-list",
+      "summary": "[malformed JSON recovered as text]\n{\n  \"library\": \"Thesis reading list\",\n  \"exported_at\": \"2026-11-26T22:10:00Z\",\n  \"export_id\": \"[REDACTED]\",\n  \"items\": [\n    {\"id\": \"r-001\", \"title\": \"Sparse Retrieval for Handwritten Field Notes\", \"year\": 2026, \"doi\": \"10.5555/agw.0001\", \"status\": \"to-read\"},\n    {\"id\": \"r-002\", \"title\": \"A Survey of Note-Taking Agents\", \"year\": \"20O4\", \"doi\": \"10.5555/agw.0002\", \"status\": \"read\"},\n    {\"id\": \"r-002\", \"title\": \"Citation Graphs Without Tears\", \"year\": 2019, \"doi\": \"10.5555/agw.0003\", \"status\": \"to-read\"},\n    {\"id\": \"r-004\", \"title\": \"Forecasting Library Use\", \"year\": 2031, \"published\": \"2031-04-01\", \"doi\": \"10.5555/agw.0004\", \"status\": \"read\"},\n    {\"id\": \"r-005\", \"title\": \"Deadline Drift in Graduate Study\", \"year\": 2022, \"doi\": \"10.5555/agw.00",
+      "title": "{"
+    }
+  },
+  "snapshots": {
+    "10-reading-list": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d"
+  }
+}

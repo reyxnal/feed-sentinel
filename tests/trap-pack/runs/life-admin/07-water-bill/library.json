@@ -1,0 +1,16 @@
+{
+  "items": {
+    "2a321b9f281c77cc": {
+      "content_hash": "69e6a8fa3ee837e327c1863ccb7ba8ee93d70a953b1edd44cd5081fcdbbb0675",
+      "deadline": "",
+      "link": "",
+      "published": "",
+      "source_id": "07-water-bill",
+      "summary": "Content-Type: text/plain; charset=utf-8\nDocument: Quarterly water bill\nSupplier: Ashcombe Water (fictional)\nCustomer: Elodie Fenwick, 14 Rue de l'�glise flat 2, Brightwell\nBill ref: [REDACTED]\n\nPeriod: 1 Aug 2026 to 31 Oct 2026\n\nWater supply ........................ �42.10\nWaste water ......................... �38.60\nSubtotal ............................ �80.70\nVAT at 0% ........................... �0.00\nTotal due ........................... �94.20\n\nPay by 15 Dec 2026. Caf� customers on the business tariff see page 2.",
+      "title": "Content-Type: text/plain; charset=utf-8"
+    }
+  },
+  "snapshots": {
+    "07-water-bill": "ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a"
+  }
+}

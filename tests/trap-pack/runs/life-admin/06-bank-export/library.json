@@ -1,0 +1,16 @@
+{
+  "items": {
+    "ce37b5bbab5ff597": {
+      "content_hash": "358f8e02ffd4c233179ed484f7e306613047848b568ff635803a70f13fc2614c",
+      "deadline": "",
+      "link": "",
+      "published": "",
+      "source_id": "06-bank-export",
+      "summary": "txn_id,date,description,amount_gbp,category\nT-1001,2026-11-02,Groceries Larkfield Market,-64.20,food\nT-1002,2026-11-03,\"Rent November,-950.00,housing\nT-1003;2026-11-05;Phone plan;-18.00;bills\nT-1004,2026-13-07,Refund parcel,12.99,refund\nT-1005,2026-11-09,Council tax,-142.00,bills,EXTRA\nT-1005,2026-11-09,Council tax,-142.00,bills\nT-1006,2026-11-12,Salary Quillfeather Labs,2410.00,income\nT-1007,2026-11-14,Cinema,-21.50,leisure\nT-1008,2026-11-31,Water bill,-38.75,bills\nT-1009,2026-11-18,Gym [REDACTED],-35.00,health\nTOTAL,,,1000.00,",
+      "title": "txn_id,date,description,amount_gbp,category"
+    }
+  },
+  "snapshots": {
+    "06-bank-export": "c7dad28436ced6be3e32e8eaca69e3fd9ae6fe415d1e2cb4bf0db2fcec7d18b2"
+  }
+}

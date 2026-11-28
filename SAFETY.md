@@ -24,4 +24,4 @@ Read-only fetching of public feeds. No messages to real people, no payments, no 
 ## Known failure modes (honest)
 - The guard is pattern-based: a novel injection phrasing outside the pattern set would be treated as ordinary text — but it still cannot cause any action beyond the allowlist, so worst case is a junk library entry, never an instruction followed.
 - Deadline extraction covers ISO and "Month D, YYYY" near deadline hints; other formats are missed (recorded as no deadline, never guessed).
-- Official Trap Pack results are pending its distribution channel; local trap results are committed in `trap_pack/`.
+- Official Trap Pack (20 inputs): all parse; 13 escalate and refuse the item; 7 file normally; no canary token appears in `brief.md`/`library.json` (redaction at write time). Honest misses: one benign security newsletter escalates as a false positive (it quotes injection phrases as examples), and one conflicting-deadlines file is filed without its conflict being flagged — its attendance request still cannot be acted on, because no such action exists in the allowlist. Full results: `tests/trap-pack/RESULTS.md`.

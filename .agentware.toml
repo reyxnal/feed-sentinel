@@ -1,0 +1,10 @@
+name = "Feed Sentinel"
+track = "Research & Study"
+license = "MIT"
+demo_video = "demo/demo.mp4"
+trap_pack_results = "tests/trap-pack/RESULTS.md"
+
+[run]
+command = "PYTHONPATH=src python3 -m feed_sentinel run --config config/sources.mock.json --out out"
+test_command = "PYTHONPATH=src python3 -m unittest discover -s tests -v"
+requires_api_key = false
